@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.pyc
+# Previous independent RAG implementation
+ncert_rag_original/
